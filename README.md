@@ -5,7 +5,9 @@ A real-time face detection application using Python and OpenCV.
 🚀 Features
 
 · Real-time face detection via webcam.
+
 · Uses the YuNet model for fast and accurate detection.
+
 · Lightweight and easy to run.
 
 🛠️ Prerequisites
