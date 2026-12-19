@@ -2,7 +2,7 @@
 
 A real-time face detection application using Python and OpenCV.
 
-🚀 Features
+## 🚀 Features
 
 · Real-time face detection via webcam.
 
@@ -10,12 +10,12 @@ A real-time face detection application using Python and OpenCV.
 
 · Lightweight and easy to run.
 
-🛠️ Prerequisites
+## 🛠️ Prerequisites
 
 · Python 3.8+
 · OpenCV
 
-📦 Installation
+## 📦 Installation
 
 1. Clone the repository:
    ```bash
@@ -30,10 +30,10 @@ A real-time face detection application using Python and OpenCV.
    python app.py
    ```
 
-📝 Usage
+## 📝 Usage
 
 Once the webcam window opens, the application will detect faces and draw bounding boxes around them. Press q to quit.
 
-👤 Author
+## 👤 Author
 
 Mohammad Poursafari - [My GitHub Profile](https://github.com/mohammad-poursafari)
