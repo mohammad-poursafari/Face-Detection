@@ -36,4 +36,4 @@ Once the webcam window opens, the application will detect faces and draw boundin
 
 👤 Author
 
-Mohammad Poursafari - My GitHub Profile
+Mohammad Poursafari - [My GitHub Profile](https://github.com/mohammad-poursafari)
