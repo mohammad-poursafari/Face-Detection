@@ -1,4 +1,4 @@
-Face Detection
+# Face Detection
 
 A real-time face detection application using Python and OpenCV.
 
