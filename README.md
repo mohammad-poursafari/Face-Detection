@@ -18,17 +18,18 @@ A real-time face detection application using Python and OpenCV.
 📦 Installation
 
 1. Clone the repository:
-  
+   ```bash
    git clone https://github.com/mohammad-poursafari/Face-Detection.git
-   
+   ```
 2. Install the required dependencies:
-  
+   ```bash
    pip install opencv-python
-   
+   ```
 3. Run the application:
-  
+   ```bash
    python app.py
-   
+   ```
+
 📝 Usage
 
 Once the webcam window opens, the application will detect faces and draw bounding boxes around them. Press q to quit.
